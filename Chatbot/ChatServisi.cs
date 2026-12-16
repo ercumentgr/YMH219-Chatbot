@@ -6,7 +6,7 @@ namespace Chatbot;
 
 internal sealed class ChatServisi
 {
-    public const string Model = "qwen2.5:0.5b";
+    public const string Model = "qwen2.5:1.5b";
     public const int MesajSiniri = 1000;
     private const int GecmisSiniri = 16;
 
